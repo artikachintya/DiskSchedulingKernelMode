@@ -1,0 +1,1 @@
+savedcmd_/home/vboxuser/disk_scheduling/aol_disk_scheduling.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/vboxuser/disk_scheduling/aol_disk_scheduling.ko /home/vboxuser/disk_scheduling/aol_disk_scheduling.o /home/vboxuser/disk_scheduling/aol_disk_scheduling.mod.o
